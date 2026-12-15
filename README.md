@@ -1,29 +1,84 @@
-# Préstamos de Equipo de Laboratorio
+# \# 🖥️ Préstamos de Equipo de Laboratorio
 
-Aplicación web para gestionar préstamos de equipo de laboratorio. Permite consultar existencias, registrar préstamos y recibir devoluciones en tiempo real, sin recargar la página.
+# 
 
-> **Proyecto académico** — Examen extraordinario de Programación Web 2
+# Aplicación web para gestionar préstamos de equipo de laboratorio. Permite consultar existencias, registrar préstamos y recibir devoluciones de forma dinámica sin recargar la página.
 
-## 🚀 Demo en vivo
+# 
 
-🔗 [Ver aplicación publicada en Netlify](https://zippy-duckanoo-1d329f.netlify.app)
+# > 📚 Proyecto desarrollado para la materia \*\*Programación Web 2\*\* — Examen Extraordinario  
 
-## ✨ Características
+# > 👨‍🎓 \*\*Autor:\*\* José Luis Hernández Cruz  
 
-- 📦 **Inventario en tiempo real**: muestra la disponibilidad de cada equipo (Laptop, Proyector, Tableta, Monitor).
-- 📝 **Registro de préstamos**: con validaciones de alias, equipo y cantidad.
-- 🔄 **Devoluciones independientes**: cada préstamo se devuelve por separado, sin afectar otros del mismo equipo.
-- 🔍 **Filtro dinámico**: busca equipos por nombre ignorando mayúsculas/minúsculas.
-- ⚠️ **Mensajes de error claros**: rechaza préstamos inválidos sin modificar las existencias.
-- 📱 **Diseño responsivo**: funciona en escritorio y móvil.
+# > 👥 \*\*Grupo:\*\* EB11 (2027-I)   
 
-## 🛠️ Tecnologías
+# > 🏫 \*\*Institución:\*\* UNAM — FES Aragón
 
-- **HTML5** — Estructura semántica con `<label>` visibles.
-- **CSS3** — Diseño limpio y responsivo.
-- **JavaScript (ES6+)** — Lógica de la aplicación, DOM y `fetch`.
-- **JSON** — Archivo `equipos.json` como fuente de datos.
-- **Netlify** — Alojamiento estático.
-- **GitHub** — Control de versiones.
+# >    \*\*Profesor:\*\* AARON VELASCO AGUSTIN
 
-## 📁 Estructura del proyecto
+# \---
+
+# 
+
+# \## 🌐 Sitio publicado
+
+# 
+
+# 🔗 \[https://zippy-duckanoo-1d329f.netlify.app](https://zippy-duckanoo-1d329f.netlify.app)
+
+# 
+
+# \---
+
+# 
+
+# \## ✨ Características
+
+# 
+
+# \- ✅ \*\*Consulta de inventario en tiempo real\*\* con cantidades disponibles.
+
+# \- ✅ \*\*Registro de préstamos\*\* con validaciones completas (alias, equipo, cantidad).
+
+# \- ✅ \*\*Devoluciones independientes\*\* por cada préstamo activo.
+
+# \- ✅ \*\*Filtro dinámico\*\* por nombre de equipo (ignora mayúsculas/minúsculas).
+
+# \- ✅ \*\*Validación de existencias\*\*: impide prestar más de lo disponible.
+
+# \- ✅ \*\*Avisos de carga y errores\*\* durante la obtención del inventario.
+
+# \- ✅ \*\*Diseño responsivo\*\* y accesible con etiquetas visibles.
+
+# \- ✅ \*\*100% JavaScript puro\*\*, sin frameworks ni librerías externas.
+
+# 
+
+# \---
+
+# 
+
+# \## 🛠️ Tecnologías utilizadas
+
+# 
+
+# | Tecnología | Uso |
+
+# |------------|-----|
+
+# | \*\*HTML5\*\* | Estructura semántica del sitio |
+
+# | \*\*CSS3\*\* | Estilos y diseño responsivo |
+
+# | \*\*JavaScript (ES6+)\*\* | Lógica de la aplicación, DOM y `fetch` |
+
+# | \*\*JSON\*\* | Archivo de inventario (`equipos.json`) |
+
+# | \*\*Git / GitHub\*\* | Control de versiones |
+
+# | \*\*Netlify\*\* | Alojamiento estático |
+
+# 
+
+
+
