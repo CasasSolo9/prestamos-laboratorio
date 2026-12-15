@@ -24,9 +24,12 @@ function cargarInventario() {
       return response.json();
     })
     .then(data => {
+      // Limpiar espacios en las claves del JSON
       inventario = data.map(item => ({
-        ...item,
-        disponibles: item.total
+        id: parseInt(item.id),
+        nombre: item.nombre.trim(),
+        total: parseInt(item.total),
+        disponibles: parseInt(item.total)
       }));
       datosCargados = true;
       actualizarSelectEquipos();
