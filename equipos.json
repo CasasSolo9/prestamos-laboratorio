@@ -1,22 +1,6 @@
 [
-  {
-    "id": 1,
-    "nombre": "Laptop",
-    "total": 5
-  },
-  {
-    "id": 2,
-    "nombre": "Proyector",
-    "total": 2
-  },
-  {
-    "id": 3,
-    "nombre": "Tableta",
-    "total": 4
-  },
-  {
-    "id": 4,
-    "nombre": "Monitor",
-    "total": 3
-  }
+  { "id": 1, "nombre": "Laptop", "total": 5 },
+  { "id": 2, "nombre": "Proyector", "total": 2 },
+  { "id": 3, "nombre": "Tableta", "total": 4 },
+  { "id": 4, "nombre": "Monitor", "total": 3 }
 ]
